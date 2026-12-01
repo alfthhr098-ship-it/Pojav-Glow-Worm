@@ -19,7 +19,8 @@ plugins {
 apply(plugin = "stringfog")
 
 val appPackageName = "net.kdt.pojavlaunch.firefly"
-val currentVersion = "snowdrop"
+val appId = "com.frostlauncher.app"
+val currentVersion = "frost"
 
 var localProperty: Properties? = null
 if (file("${rootDir}/local.properties").exists()) {
@@ -102,7 +103,7 @@ fun setOutputFileName(variant: Variant, output: VariantOutputImpl) {
     val abi = output.getFilter(ABI)?.identifier ?: "all"
     val baseVersionName = currentDate()
     val buildTypeSuffix = if (variant.buildType == "release") baseVersionName else "Debug-${baseVersionName}"
-    val baseName = "Pojav-Glow-Worm-${buildTypeSuffix}"
+    val baseName = "FrostLauncher-${buildTypeSuffix}"
 
     output.outputFileName = "${baseName}-${abi}.apk"
 }
@@ -180,7 +181,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = appPackageName
+        applicationId = appId
         minSdk = 26
         targetSdk = 28
         versionCode = 9999999
@@ -198,9 +199,9 @@ android {
                 "proguard-rules.pro"
             )
             signingConfig = signingConfigs.getByName("customDebug")
-            resValue("string", "application_package", "${appPackageName}.debug")
-            resValue("string", "storageProviderAuthorities", "${appPackageName}.scoped.gamefolder.debug")
-            resValue("string", "fileProviderAuthorities", "${appPackageName}.scoped.FileFileProvider.debug")
+            resValue("string", "application_package", "${appId}.debug")
+            resValue("string", "storageProviderAuthorities", "${appId}.scoped.gamefolder.debug")
+            resValue("string", "fileProviderAuthorities", "${appId}.scoped.FileFileProvider.debug")
         }
         release {
             isDebuggable = false
@@ -210,9 +211,9 @@ android {
                 "proguard-rules.pro"
             )
             signingConfig = signingConfigs.getByName("releaseBuild")
-            resValue("string", "application_package", appPackageName)
-            resValue("string", "storageProviderAuthorities", "${appPackageName}.scoped.gamefolder")
-            resValue("string", "fileProviderAuthorities", "${appPackageName}.scoped.FileFileProvider")
+            resValue("string", "application_package", appId)
+            resValue("string", "storageProviderAuthorities", "${appId}.scoped.gamefolder")
+            resValue("string", "fileProviderAuthorities", "${appId}.scoped.FileFileProvider")
         }
         configureEach {
             resValue("string", "curseforge_api_key", curseForgeApiKey.toString())

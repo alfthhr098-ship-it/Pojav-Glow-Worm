@@ -37,7 +37,7 @@
     <string name="preference_enable_log_output_desc">在應用程式正式開始運行遊戲時啟用日誌輸出介面</string>
     <string name="preference_enable_log_output_title">在遊戲啟動時啟用日誌輸出</string>
     <string name="preference_category_custom_path">自定義路徑</string>
-    <string name="app_start_toast">#歡迎來到 Pojav GlowWorm!!!!</string>
+    <string name="app_start_toast">#歡迎來到 FrostLauncher!!!!</string>
     <string name="mcl_setting_current_fps">顯示當前幀率</string>
     <string name="mcl_setting_renderer_vgpu">vgpu - (最高支援到 1.16.5, 快速)</string>
     <string name="mcl_setting_renderer_virgl">virglrenderer - (所有版本, 中等)</string>
@@ -112,7 +112,7 @@
     <string name="customglglsl_alertdialog_error_gl">GL 版本必須在 2.8 到 4.6 之間</string>
     <string name="customglglsl_alertdialog_error_glsl">GLSL 版本必須在 280 到 460 之間</string>
     <!-- Customize Game Path -->
-    <string name="permissions_manage_external_storage">Pojav Glow·Worm需要管理設備上所有文件的權限，以便自定義遊戲文件保存的位置。請授予 Pojav Glow·Worm 權限！</string>
+    <string name="permissions_manage_external_storage">FrostLauncher需要管理設備上所有文件的權限，以便自定義遊戲文件保存的位置。請授予 FrostLauncher 權限！</string>
     <string name="profiles_path_title">遊戲路徑管理</string>
     <string name="profiles_path_default">默認路徑</string>
     <string name="profiles_path_create_new">添加新路徑</string>

@@ -24,7 +24,7 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentContainerView;
 import androidx.fragment.app.FragmentManager;
 
-import com.firefly.feature.UpdateLauncher;
+import com.kdt.mcgui.FrostAnim;
 import com.kdt.mcgui.ProgressLayout;
 import com.kdt.mcgui.mcAccountSpinner;
 
@@ -62,6 +62,7 @@ public class LauncherActivity extends BaseActivity {
     private ImageButton mSettingsButton;
     private ProgressLayout mProgressLayout;
     private ProgressServiceKeeper mProgressServiceKeeper;
+    private FrostAnim.Ambient mAmbient;
     private NotificationManager mNotificationManager;
 
     /* Allows to switch from one button "type" to another */
@@ -192,6 +193,7 @@ public class LauncherActivity extends BaseActivity {
         );
         getWindow().setBackgroundDrawable(null);
         bindViews();
+        mAmbient = new FrostAnim.Ambient(findViewById(R.id.frost_glow_a), findViewById(R.id.frost_glow_b));
         checkNotificationPermission();
         mNotificationManager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
         ProgressKeeper.addTaskCountListener(mDoubleLaunchPreventionListener);
@@ -205,21 +207,20 @@ public class LauncherActivity extends BaseActivity {
         mProgressLayout.observe(ProgressLayout.UNPACK_RUNTIME);
         mProgressLayout.observe(ProgressLayout.AUTHENTICATE_MICROSOFT);
         mProgressLayout.observe(ProgressLayout.MINECRAFT_VERSION_REPAIR);
-        // 初始化并调用 UpdateLauncher 进行更新检查
-        UpdateLauncher updateLauncher = new UpdateLauncher(this);
-        updateLauncher.checkForUpdates(true);
     }
 
     @Override
     protected void onResume() {
         super.onResume();
         ContextExecutor.setActivity(this);
+        if (mAmbient != null) mAmbient.start();
     }
 
     @Override
     protected void onPause() {
         super.onPause();
         ContextExecutor.clearActivity();
+        if (mAmbient != null) mAmbient.pause();
     }
 
     @Override
@@ -236,6 +237,7 @@ public class LauncherActivity extends BaseActivity {
     @Override
     protected void onDestroy() {
         super.onDestroy();
+        if (mAmbient != null) mAmbient.stop();
         mProgressLayout.cleanUpObservers();
         ProgressKeeper.removeTaskCountListener(mProgressLayout);
         ProgressKeeper.removeTaskCountListener(mProgressServiceKeeper);

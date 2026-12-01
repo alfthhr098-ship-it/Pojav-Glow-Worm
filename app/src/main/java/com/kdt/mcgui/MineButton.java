@@ -19,6 +19,13 @@ public class MineButton extends androidx.appcompat.widget.AppCompatButton {
         init();
     }
 
+    @Override
+    public void setPressed(boolean pressed) {
+        boolean changed = isPressed() != pressed;
+        super.setPressed(pressed);
+        if (changed) FrostAnim.pressScale(this, pressed);
+    }
+
     public void init() {
         setTypeface(ResourcesCompat.getFont(getContext(), R.font.noto_sans_bold));
         setBackground(ResourcesCompat.getDrawable(getResources(), R.drawable.mine_button_background, null));

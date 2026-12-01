@@ -26,6 +26,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         MarkdownRenderer.INSTANCE.init(this);
         Tools.setFullscreen(this, setFullscreen());
         Tools.updateWindowSize(this);
+        FrostDisplay.requestHighRefresh(this);
     }
 
     /**
@@ -40,6 +41,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         super.onResume();
         ContextExecutor.setActivity(this);
         Tools.checkStorageInteractive(this);
+        FrostDisplay.requestHighRefresh(this);
     }
 
     @Override

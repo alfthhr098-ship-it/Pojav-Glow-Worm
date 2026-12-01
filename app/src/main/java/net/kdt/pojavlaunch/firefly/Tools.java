@@ -1103,6 +1103,7 @@ public final class Tools {
         // When people tab out, it might happen
         //TODO handle custom animations
         fragmentActivity.getSupportFragmentManager().beginTransaction()
+                .setCustomAnimations(R.anim.frost_enter, R.anim.frost_exit, R.anim.frost_pop_enter, R.anim.frost_pop_exit)
                 .setReorderingAllowed(true)
                 .addToBackStack(fragmentClass.getName())
                 .replace(R.id.container_fragment, fragmentClass, bundle, fragmentTag).commit();

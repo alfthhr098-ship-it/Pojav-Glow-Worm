@@ -46,6 +46,7 @@ public class TextProgressBar extends ProgressBar {
         mTextPaint.setColor(Color.WHITE);
         mTextPaint.setFlags(Paint.FAKE_BOLD_TEXT_FLAG);
         mTextPaint.setAntiAlias(true);
+        mTextPaint.setShadowLayer(2f, 0f, 1f, 0x66000000);
     }
 
     @Override

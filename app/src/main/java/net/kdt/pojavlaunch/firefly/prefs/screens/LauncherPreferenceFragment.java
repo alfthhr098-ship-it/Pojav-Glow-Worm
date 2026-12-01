@@ -3,6 +3,7 @@ package net.kdt.pojavlaunch.firefly.prefs.screens;
 
 import android.app.Activity;
 import android.content.SharedPreferences;
+import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
 
@@ -10,6 +11,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.recyclerview.widget.RecyclerView;
 
 import net.kdt.pojavlaunch.firefly.LauncherActivity;
 import net.kdt.pojavlaunch.firefly.R;
@@ -23,8 +25,14 @@ public class LauncherPreferenceFragment extends PreferenceFragmentCompat impleme
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        view.setBackgroundColor(getResources().getColor(R.color.background_app));
+        view.setBackgroundColor(Color.TRANSPARENT);
         super.onViewCreated(view, savedInstanceState);
+        float density = getResources().getDisplayMetrics().density;
+        int side = (int) (12 * density);
+        view.setPadding(side, (int) (4 * density), side, (int) (10 * density));
+        RecyclerView list = getListView();
+        list.setBackgroundResource(R.drawable.frost_glass_card);
+        list.setPadding((int) (6 * density), (int) (8 * density), (int) (6 * density), (int) (8 * density));
     }
 
     @Override

@@ -26,6 +26,7 @@ import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 
+import com.kdt.mcgui.FrostAnim;
 import com.kdt.mcgui.mcVersionSpinner;
 import com.movtery.ui.fragment.ProfilePathManagerFragment;
 import com.qz.terminal2.ConsoleActivity;
@@ -89,6 +90,11 @@ public class MainMenuFragment extends Fragment implements TaskCountListener {
             ((LauncherActivity) requireActivity()).launchGameSkippingIntegrityCheck();
             return true;
         });
+
+        float density = getResources().getDisplayMetrics().density;
+        FrostAnim.staggerIn(-14 * density, 60, 45,
+                mAboutLauncherButton, mCustomControlButton, mInstallJarButton,
+                mVersionManagerButton, mStartTerminalButton, mShareLogsButton);
 
     }
 

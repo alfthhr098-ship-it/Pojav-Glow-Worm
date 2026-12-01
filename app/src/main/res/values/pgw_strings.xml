@@ -9,7 +9,7 @@
     <string name="preference_enable_log_output_desc">Enable the log output interface when the application officially starts running the game</string>
     <string name="preference_enable_log_output_title">Enable log output on game startup</string>
     <string name="preference_category_custom_path">Custom path</string>
-    <string name="app_start_toast">#Welcome to Pojav Glow·Worm!!!!</string>
+    <string name="app_start_toast">#Welcome to FrostLauncher!!!!</string>
     <string name="mcl_setting_current_fps">Show Current Fps</string>
     <string name="mcl_setting_renderer_vgpu">vgpu - (up to 1.16.5, fast)</string>
     <string name="mcl_setting_renderer_virgl">virglrenderer - (all versions, mid)</string>
@@ -84,7 +84,7 @@
     <string name="customglglsl_alertdialog_error_gl">GL version must be between 2.8 and 4.6</string>
     <string name="customglglsl_alertdialog_error_glsl">GLSL version must be between 280 and 460</string>
     <!-- Customize Game Path -->
-    <string name="permissions_manage_external_storage">Pojav Glow·Worm requires permission to manage all files on the device in order to customize the location where game files are saved. Please grant permission to Pojav Glow·Worm!</string>
+    <string name="permissions_manage_external_storage">FrostLauncher requires permission to manage all files on the device in order to customize the location where game files are saved. Please grant permission to FrostLauncher!</string>
     <string name="profiles_path_title">Game Path Management</string>
     <string name="profiles_path_default">Default Path</string>
     <string name="profiles_path_create_new">Add New Path</string>

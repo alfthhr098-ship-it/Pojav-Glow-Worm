@@ -166,7 +166,7 @@ public class mcAccountSpinner extends AppCompatSpinner implements AdapterView.On
     @SuppressLint("ClickableViewAccessibility")
     private void init() {
         // Set visual properties
-        setBackgroundColor(getResources().getColor(R.color.background_status_bar));
+        setBackgroundResource(R.drawable.frost_glass_bar);
         mLoginBarPaint.setColor(getResources().getColor(R.color.minebutton_color));
         mLoginBarPaint.setStrokeWidth(getResources().getDimensionPixelOffset(R.dimen._2sdp));
 
@@ -202,8 +202,10 @@ public class mcAccountSpinner extends AppCompatSpinner implements AdapterView.On
     protected void onDraw(Canvas canvas) {
         if (mLoginBarWidth == -1) mLoginBarWidth = getWidth(); // Initial draw
 
-        float bottom = getHeight() - mLoginBarPaint.getStrokeWidth() / 2;
-        canvas.drawLine(0, bottom, mLoginBarWidth, bottom, mLoginBarPaint);
+        float density = getResources().getDisplayMetrics().density;
+        float inset = 14 * density;
+        float bottom = getHeight() - mLoginBarPaint.getStrokeWidth() / 2 - 3 * density;
+        canvas.drawLine(inset, bottom, Math.max(inset, mLoginBarWidth - inset), bottom, mLoginBarPaint);
     }
 
     public void removeCurrentAccount(){

@@ -4,7 +4,7 @@ import static android.view.ViewGroup.LayoutParams.MATCH_PARENT;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.os.Build;
-import android.transition.Slide;
+import android.transition.Fade;
 import android.transition.Transition;
 import android.util.AttributeSet;
 import android.util.TypedValue;
@@ -112,9 +112,9 @@ public class mcVersionSpinner extends ExtendedTextView {
      */
     private void init() {
         // Setup various attributes
-        setTextSize(TypedValue.COMPLEX_UNIT_PX, getResources().getDimensionPixelSize(R.dimen._12ssp));
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         setGravity(Gravity.CENTER_VERTICAL);
-        int startPadding = getContext().getResources().getDimensionPixelOffset(R.dimen._17sdp);
+        int startPadding = getContext().getResources().getDimensionPixelOffset(R.dimen._8sdp);
         int endPadding = getContext().getResources().getDimensionPixelOffset(R.dimen._5sdp);
         setPaddingRelative(startPadding, 0, endPadding, 0);
         setCompoundDrawablePadding(startPadding);
@@ -133,6 +133,7 @@ public class mcVersionSpinner extends ExtendedTextView {
                     mPopupWindow.dismiss();
                     return;
                 }
+                mPopupWindow.setWidth(getWidth());
                 mPopupWindow.showAsDropDown(mcVersionSpinner.this, 0, offset);
                 // Post() is required for the layout inflation phase
                 post(() -> mListView.setSelection(mSelectedIndex));
@@ -182,7 +183,9 @@ public class mcVersionSpinner extends ExtendedTextView {
 
         // Custom animation, nice slide in
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            mPopupAnimation = new Slide(Gravity.BOTTOM);
+            Transition fade = new Fade();
+            fade.setDuration(160);
+            mPopupAnimation = fade;
             mPopupWindow.setEnterTransition((Transition) mPopupAnimation);
             mPopupWindow.setExitTransition((Transition) mPopupAnimation);
         }

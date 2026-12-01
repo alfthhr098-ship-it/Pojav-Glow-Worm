@@ -13,7 +13,7 @@
     <!-- AlertDialog title -->
     <string name="alerttitle_installmod">選擇 Mod 安裝器</string>
     <!-- Error messages -->
-    <string name="error_fatal">Pojav Glow·Worm 意外崩潰</string>
+    <string name="error_fatal">FrostLauncher 意外崩潰</string>
     <string name="error_no_version">無版本！</string>
     <string name="error_version_requires_repair">此版本檔案不完整，請先正常啟動以完成修復。</string>
     <string name="version_manager_title">版本管理</string>
@@ -333,7 +333,7 @@
     <string name="preference_gyro_sample_rate_title">陀螺儀採樣率</string>
     <string name="preference_gyro_sample_rate_description">如果您在陀螺儀控制上遇到效能問題，請新增此值。</string>
     <string name="microsoft_login_retry_later">您的操作過於頻繁，請稍後再試！</string>
-    <string name="storage_required">Pojav Glow·Worm需要連接外部存儲，請重新連接並重啓應用。</string>
+    <string name="storage_required">FrostLauncher需要連接外部存儲，請重新連接並重啓應用。</string>
     <string name="mcl_setting_title_buttonallcaps">在按鈕標籤中僅使用大寫字母</string>
     <string name="mcl_setting_subtitle_buttonallcaps">如果您想在控制鍵中使用並顯示小寫字母，請關閉此設定。</string>
     <string name="create_profile">新增設定檔</string>
@@ -386,7 +386,7 @@
     <string name="modpack_download_downloading_mods">正在下載模組（%.2fMB / %.2fMB）</string>
     <string name="modpack_download_downloading_mods_fc">正在下載模組（檔案%d中的%d）</string>
     <string name="modpack_download_applying_overrides">正在應用覆蓋（%d/%d）</string>
-    <string name="modpack_install_notification_title">Pojav綜合包安裝器</string>
+    <string name="modpack_install_notification_title">FrostLauncher 綜合包安裝器</string>
     <string name="modpack_install_notification_success">點擊此處完成 modpack 安裝</string>
     <string name="modpack_install_notification_data_not_available">模組加載器資訊下載失敗！</string>
     <string name="modpack_install_modloader_download_failed">模組加載器文件下載失敗！</string>
@@ -409,7 +409,7 @@
     <string name="notif_download_finished">遊戲已準備好啟動</string>
     <string name="notif_download_finished_desc">點此開始!</string>
     <string name="notification_permission_dialog_title">權限要求</string>
-    <string name="notification_permission_dialog_text">Pojav Glow·Worm 需要獲得發送通知的權限，以防止遊戲/模組包下載在您離開應用程式時停止。 如果沒有此權限，當您將 Pojav Glow·Worm 置於背景模式時，Android 可能會關閉您的下載。</string>
+    <string name="notification_permission_dialog_text">FrostLauncher 需要獲得發送通知的權限，以防止遊戲/模組包下載在您離開應用程式時停止。 如果沒有此權限，當您將 FrostLauncher 置於背景模式時，Android 可能會關閉您的下載。</string>
     <string name="notification_permission_toast">您以後隨時可以透過進入「設定」來改變意願</string>
     <string name="preference_ask_for_notification_title">允許通知</string>
     <string name="preference_ask_for_notification_description">點擊重新要求通知權限，以確保遊戲/模組包後台下載正常工作。</string>

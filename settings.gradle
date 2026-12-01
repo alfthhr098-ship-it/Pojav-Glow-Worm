@@ -15,7 +15,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name='Pojav-Glow-Worm'
+rootProject.name='FrostLauncher'
 //include ':jre_lwjgl3glfw'
 include ':app'
 

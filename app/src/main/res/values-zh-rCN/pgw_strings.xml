@@ -42,7 +42,7 @@
     <string name="mcl_setting_renderer_virgl">virglrenderer - (所有版本, 中)</string>
     <string name="mcl_setting_renderer_freedreno">Freedreno (Adreno) - (所有版本, 中)</string>
     <string name="mcl_setting_renderer_panfrost">Panfrost (Mali)</string>
-    <string name="app_start_toast">#欢迎使用Pojav Glow·Worm!!!!</string>
+    <string name="app_start_toast">#欢迎使用FrostLauncher!!!!</string>
     <string name="preference_mouse_description">设置游戏内鼠标图标</string>
     <string name="preference_mouse_title">鼠标图标自定义</string>
     <string name="notif_mouse">设置完成</string>
@@ -112,7 +112,7 @@
     <string name="customglglsl_alertdialog_error_gl">GL版本必须在2.8和4.6之间</string>
     <string name="customglglsl_alertdialog_error_glsl">GLSL版本必须在280和460之间</string>
     <!-- Customize Game Path  -->
-    <string name="permissions_manage_external_storage">Pojav Glow·Worm 需要管理设备所有文件的权限，以便自定义保存游戏文件位置，请为 Pojav Glow·Worm 开启权限！</string>
+    <string name="permissions_manage_external_storage">FrostLauncher 需要管理设备所有文件的权限，以便自定义保存游戏文件位置，请为 FrostLauncher 开启权限！</string>
     <string name="profiles_path_title">游戏路径管理</string>
     <string name="profiles_path_default">默认路径</string>
     <string name="profiles_path_create_new">添加新路径</string>

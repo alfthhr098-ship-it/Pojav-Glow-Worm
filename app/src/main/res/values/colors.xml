@@ -3,13 +3,25 @@
     <color name="control_button_color">#4CC4C4C4</color>
     <color name="control_button_pressed_color">#4D000000</color>
 
-    <color name="minebutton_color">#57CC33</color>
-    <color name="background_app">#181818</color>
-    <color name="divider">@color/background_overlay</color>
-    <color name="background_overlay">#464646</color>
-    <color name="background_status_bar">#242424</color>
-    <color name="background_bottom_bar">#232323</color>
+    <!-- FrostLauncher palette -->
+    <color name="frost_deep">#052B3A</color>
+    <color name="frost_dark">#07475C</color>
+    <color name="frost_mid">#0A6E88</color>
+    <color name="frost_bright">#1493B3</color>
+    <color name="frost_cyan">#5CE1F5</color>
+    <color name="frost_ice">#C9F6FF</color>
+    <color name="frost_ink">#05303F</color>
+    <color name="frost_glass">#24FFFFFF</color>
+    <color name="frost_glass_border">#55FFFFFF</color>
+
+    <!-- Legacy names kept so every existing layout picks up the new look -->
+    <color name="minebutton_color">@color/frost_cyan</color>
+    <color name="background_app">#07475C</color>
+    <color name="divider">#33FFFFFF</color>
+    <color name="background_overlay">#33FFFFFF</color>
+    <color name="background_status_bar">#24FFFFFF</color>
+    <color name="background_bottom_bar">#F2063A4D</color>
 
     <color name="primary_text">#FFFFFF</color>
-    <color name="secondary_text">#B2B2B2</color>
+    <color name="secondary_text">#B8E6F0</color>
 </resources>
